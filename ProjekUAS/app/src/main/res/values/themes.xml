@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ProjekUAS" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/golden_amber</item>
+        <item name="colorSecondaryVariant">@color/golden_amber</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <!-- Background and Surface colors -->
+        <item name="android:windowBackground">@color/soft_beige</item>
+        <item name="colorSurface">@color/soft_beige</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- TextInputLayout styles to ensure visibility -->
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+    </style>
+
+    <style name="Theme.ProjekUAS" parent="Base.Theme.ProjekUAS" />
+</resources>

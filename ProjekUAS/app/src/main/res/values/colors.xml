@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#954535</color> <!-- Chestnut Brown -->
+    <color name="primary_dark">#703429</color>
+    <color name="accent">#FFBF00</color> <!-- Golden Amber -->
+    <color name="golden_amber">#FFBF00</color>
+    <color name="soft_beige">#F5F5DC</color> <!-- Soft Beige -->
+    <color name="sakura_pink">#FFB7C5</color>
+    <color name="sakura_light">#FFF0F5</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="grey_dark">#757575</color>
+    <color name="green_success">#4CAF50</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+</resources>
